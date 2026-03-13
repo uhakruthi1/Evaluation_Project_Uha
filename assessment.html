@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo Input</title>
+    <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+    <main class="appcontainer">
+        <form class="todo-form">
+            <input class="todo-input" type="text" name="todo" placeholder="Enter todo item name" required>
+            <button class="todo-submit" type="submit">submit</button>
+        </form>
+        <section class="todo-layout">
+            <div class="todo-column">
+                <h2 class="todo-heading">Pending Tasks</h2>
+                <div class="todo-list" id="pending-list"></div>
+            </div>
+            <div class="todo-column">
+                <h2 class="todo-heading">Completed Tasks</h2>
+                <div class="todo-list" id="completed-list"></div>
+            </div>
+        </section>
+    </main>
+    <script src="mvc.js"></script>
+</body>
+</html>
